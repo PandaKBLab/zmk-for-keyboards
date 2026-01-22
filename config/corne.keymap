@@ -115,9 +115,9 @@
 
         default_layer {
             bindings = <
-&kp ESC    &kp Q  &kp W  &kp E             &kp R             &kp T           &kp Y            &kp U         &kp I            &kp O            &kp P             &kp BSPC
-&kp TAB    &kp A  &kp S  &kp D             &hm LEFT_SHIFT F  &hm LEFT_WIN G  &hm RIGHT_WIN H  &hm RSHIFT J  &hm RCTRL K      &hm RIGHT_ALT L  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-&kp LSHFT  &kp Z  &kp X  &kp C             &kp V             &hm B LEFT_ALT  &kp N            &kp M         &kp COMMA        &kp DOT          &kp SEMICOLON     &hm RIGHT_SHIFT QUESTION
+&kp ESC    &kp Q  &kp W  &kp E             &kp R             &kp T           &kp Y            &kp U         &kp I            &kp O    &kp P             &kp BSPC
+&kp TAB    &kp A  &kp S  &kp D             &hm LEFT_SHIFT F  &hm LEFT_WIN G  &hm RIGHT_WIN H  &hm RSHIFT J  &hm RCTRL K      &kp L    &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&kp LSHFT  &kp Z  &kp X  &kp C             &kp V             &hm LEFT_ALT B  &hm RIGHT_ALT N  &kp M         &kp COMMA        &kp DOT  &kp SEMICOLON     &hm RIGHT_SHIFT QUESTION
                          &kp LEFT_CONTROL  &lt 3 LEFT_WIN    &lt 1 SPACE     &lt 1 ENTER      &lt 2 ESCAPE  &lt 3 BACKSPACE
             >;
         };
