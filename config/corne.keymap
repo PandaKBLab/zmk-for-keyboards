@@ -105,10 +105,10 @@
 
         default_layer {
             bindings = <
-&kp ESC    &kp Q  &kp W  &kp E             &kp R             &kp T           &kp Y            &kp U          &kp I            &kp O            &kp P             &kp BSPC
-&kp TAB    &kp A  &kp S  &kp D             &hm LEFT_SHIFT F  &hm LEFT_WIN G  &hm RIGHT_WIN H  &hm RSHIFT J   &hm RCTRL K      &hm RIGHT_ALT L  &kt LEFT_BRACKET  &kp RIGHT_BRACKET
-&kp LSHFT  &kp Z  &kp X  &kp C             &kp V             &kp B           &kp N            &kp M          &kp COMMA        &kp DOT          &kp SEMICOLON     &hm RIGHT_SHIFT QUESTION
-                         &kp LEFT_CONTROL  &kp LEFT_ALT      &lt 1 SPACE     &lt 1 ENTER      &ltq 2 ESCAPE  &lt 3 BACKSPACE
+&kp ESC    &kp Q  &kp W  &kp E             &kp R             &kp T           &kp Y            &kp U         &kp I            &kp O            &kp P             &kp BSPC
+&kp TAB    &kp A  &kp S  &kp D             &hm LEFT_SHIFT F  &hm LEFT_WIN G  &hm RIGHT_WIN H  &hm RSHIFT J  &hm RCTRL K      &hm RIGHT_ALT L  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&kp LSHFT  &kp Z  &kp X  &kp C             &kp V             &hm B LEFT_ALT  &kp N            &kp M         &kp COMMA        &kp DOT          &kp SEMICOLON     &hm RIGHT_SHIFT QUESTION
+                         &kp LEFT_CONTROL  &lt 3 LEFT_WIN    &lt 1 SPACE     &lt 1 ENTER      &lt 2 ESCAPE  &lt 3 BACKSPACE
             >;
         };
 
@@ -135,7 +135,7 @@
 &kp ESCAPE      &trans          &kp UP_ARROW    &bt BT_SEL 2     &bt BT_SEL 3  &kp HOME  &kp HOME  &trans          &kp UP_ARROW    &trans           &kp QUESTION      &kp DELETE
 &trans          &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans        &trans    &trans    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
 &kp LEFT_SHIFT  &trans          &trans          &trans           &trans        &kp END   &kp END   &trans          &trans          &trans           &kp SEMICOLON     &kp RIGHT_SHIFT
-                                                &kt C_AC_HOME    &mo 4         &trans    &trans    &trans          &trans
+                                                &kt C_AC_HOME    &trans        &mo 4     &trans    &trans          &trans
             >;
         };
 
