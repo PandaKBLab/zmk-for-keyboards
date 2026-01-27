@@ -151,9 +151,9 @@
 
         layer_4 {
             bindings = <
-&trans  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2      &trans  &bt BT_NXT      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans         &bootloader    &ext_power EP_TOG  &trans  &bt BT_CLR_ALL  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2       &trans  &bt BT_PRV      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2      &trans  &bt BT_NXT      &trans  &trans  &trans       &trans  &trans  &trans
+&trans  &trans         &bootloader    &ext_power EP_TOG  &trans  &bt BT_CLR_ALL  &trans  &trans  &bootloader  &trans  &trans  &trans
+&trans  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2       &trans  &bt BT_PRV      &trans  &trans  &trans       &trans  &trans  &trans
                                       &trans             &trans  &trans          &trans  &trans  &trans
             >;
         };
