@@ -145,7 +145,7 @@
 &kp ESCAPE      &trans          &kp UP_ARROW    &trans           &trans  &kp END  &kp HOME  &trans          &kp UP_ARROW    &trans           &kp QUESTION      &kp DELETE
 &kp HOME        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp END  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp END
 &kp LEFT_SHIFT  &trans          &trans          &trans           &trans  &kp END  &kp HOME  &trans          &trans          &trans           &kp SEMICOLON     &kp RIGHT_SHIFT
-                                                &kt C_AC_HOME    &trans  &mo 4    &trans    &trans          &trans
+                                                &kt C_AC_HOME    &trans  &mo 4    &mo 4     &trans          &trans
             >;
         };
 
