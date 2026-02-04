@@ -145,15 +145,15 @@
 &kp ESCAPE      &trans          &kp UP_ARROW    &trans           &trans  &kp END  &kp HOME  &trans          &kp UP_ARROW    &trans           &kp QUESTION      &kp DELETE
 &kp HOME        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp END  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp END
 &kp LEFT_SHIFT  &trans          &trans          &trans           &trans  &kp END  &kp HOME  &trans          &trans          &trans           &kp SEMICOLON     &kp RIGHT_SHIFT
-                                                &kt C_AC_HOME    &trans  &mo 4    &mo 4     &trans          &trans
+                                                &trans           &trans  &mo 4    &mo 4     &trans          &trans
             >;
         };
 
         layer_4 {
             bindings = <
-&trans  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2      &trans  &bt BT_NXT      &trans  &trans  &trans       &trans  &trans  &trans
-&trans  &trans         &bootloader    &ext_power EP_TOG  &trans  &bt BT_CLR_ALL  &trans  &trans  &bootloader  &trans  &trans  &trans
-&trans  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2       &trans  &bt BT_PRV      &trans  &trans  &trans       &trans  &trans  &trans
+&trans  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2      &trans  &bt BT_NXT      &trans  &trans  &trans       &trans  &kp C_POWER  &trans
+&trans  &trans         &bootloader    &ext_power EP_TOG  &trans  &bt BT_CLR_ALL  &trans  &trans  &bootloader  &trans  &trans       &trans
+&trans  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2       &trans  &bt BT_PRV      &trans  &trans  &trans       &trans  &kp C_SLEEP  &trans
                                       &trans             &trans  &trans          &trans  &trans  &trans
             >;
         };
