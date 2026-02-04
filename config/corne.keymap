@@ -119,7 +119,7 @@
         win_sleep: win_sleep {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LG(X) &kp U &kp S>;
+            bindings = <&kp LG(X) &kp G &kp S>;
             label = "WIN_SLEEP_KEY";
             wait-ms = <50>;
             tap-ms = <5>;
