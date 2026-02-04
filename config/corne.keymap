@@ -111,7 +111,7 @@
 
         sleepWindows {
             bindings = <&win_sleep>;
-            key-positions = <11 23 35 0 12 24>;
+            key-positions = <11 0>;
         };
     };
 
@@ -119,8 +119,7 @@
         win_sleep: win_sleep {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_press>, <&kt LEFT_WIN &kp X &kp G &kp S>;
-
+            bindings = <&kt LEFT_WIN &kp X &kp G &kp S>;
             label = "WIN_SLEEP";
         };
     };
