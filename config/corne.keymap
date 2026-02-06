@@ -108,23 +108,6 @@
             bindings = <&kp END>;
             key-positions = <27 28 29>;
         };
-
-        sleepWindows {
-            bindings = <&win_sleep>;
-            key-positions = <11 0>;
-        };
-    };
-
-    macros {
-        win_sleep: win_sleep {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(X) &kp G &kp S>;
-            label = "WIN_SLEEP_KEY";
-            wait-ms = <50>;
-            tap-ms = <5>;
-        };
-
     };
 
     keymap {
@@ -150,7 +133,7 @@
 
         raise_layer {
             bindings = <
-&trans        &kp F1      &kp F2           &kp F3           &kp F4           &kp F5   &kp F6   &kp F7  &kp F8  &kp F9  &kp F10           &kt DEL
+&trans        &kp F1      &kp F2           &kp F3           &kp F4           &kp F5   &kp F6   &kp F7  &kp F8  &kp F9  &kp F10           &kp DEL
 &kp CAPSLOCK  &trans      &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp F11  &kp F12  &trans  &trans  &trans  &kp LEFT_BRACKET  &kp RBKT
 &trans        &kp DELETE  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp DOT  &trans   &trans  &trans  &trans  &trans            &trans
                                            &trans           &trans           &trans   &trans   &trans  &trans
