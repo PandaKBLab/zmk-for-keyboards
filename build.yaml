@@ -12,24 +12,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          # --- TUS TECLADOS (SIN PANTALLA) ---
-          
-          # Lado IZQUIERDO
           - board: nice_nano_v2
             shield: corne_left
-            
-          # Lado DERECHO
           - board: nice_nano_v2
             shield: corne_right
-            
-          # Herramienta de Reset
           - board: nice_nano_v2
             shield: settings_reset
-            
     steps:
       - name: Checkout
         uses: actions/checkout@v3
-
       - name: Cache west modules
         uses: actions/cache@v3
         env:
@@ -46,22 +37,16 @@ jobs:
             ${{ runner.os }}-build-${{ env.cache-name }}-
             ${{ runner.os }}-build-
             ${{ runner.os }}-
-
       - name: West Init
         run: west init -l config
-
       - name: West Update
         run: west update
-
       - name: West Zephyr export
         run: west zephyr-export
-
       - name: West Build (${{ matrix.shield }})
         run: west build -s zmk/app -b ${{ matrix.board }} -- -DSHIELD="${{ matrix.shield }}" -DZMK_CONFIG="${GITHUB_WORKSPACE}/config"
-
       - name: Rename ZMK
         run: cp build/zephyr/zmk.uf2 ${{ matrix.shield }}-${{ matrix.board }}-zmk.uf2
-
       - name: Archive (${{ matrix.shield }})
         uses: actions/upload-artifact@v3
         with:
