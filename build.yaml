@@ -25,10 +25,6 @@ jobs:
           # Reset
           - board: nice_nano_v2
             shield: settings_reset
-          # Lado Izquierdo (con overlay de pines reparados)
-- board: nice_nano_v2
-  shield: corne_left
-  cmake-args: -DZMK_EXTRA_MODULES=""  
     steps:
       - name: Checkout
         uses: actions/checkout@v4
