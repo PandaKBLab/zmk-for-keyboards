@@ -1,0 +1,18 @@
+#include <dt-bindings/zmk/matrix_transform.h>
+
+&kscan0 {
+    row-gpios
+        = <&gpio0 6  (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  /* P0.06 reemplaza P0.02 */
+        , <&pro_micro 6 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+        , <&pro_micro 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+        ;
+
+    col-gpios
+        = <&gpio0 26 GPIO_ACTIVE_HIGH>                     /* P0.26 reemplaza P1.11 */
+        , <&pro_micro 9  GPIO_ACTIVE_HIGH>
+        , <&pro_micro 10 GPIO_ACTIVE_HIGH>
+        , <&pro_micro 16 GPIO_ACTIVE_HIGH>
+        , <&pro_micro 14 GPIO_ACTIVE_HIGH>
+        , <&pro_micro 15 GPIO_ACTIVE_HIGH>
+        ;
+};
