@@ -136,16 +136,16 @@
 &trans        &kp F1      &kp F2           &kp F3           &kp F4           &kp F5   &kp F6   &kp F7  &kp F8  &kp F9  &kp F10           &kp DEL
 &kp CAPSLOCK  &trans      &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp F11  &kp F12  &trans  &trans  &trans  &kp LEFT_BRACKET  &kp RBKT
 &trans        &kp DELETE  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp DOT  &trans   &trans  &trans  &trans  &trans            &trans
-                                           &trans           &trans           &trans   &trans   &trans  &trans
+                                           &trans           &trans           &mo 4    &mo 4    &trans  &trans
             >;
         };
 
         layer_3 {
             bindings = <
-&kp ESCAPE      &trans          &kp UP_ARROW    &trans           &trans  &kp END  &kp HOME  &trans          &kp UP_ARROW    &trans           &kp QUESTION      &kp DELETE
-&kp HOME        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp END  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp END
-&kp LEFT_SHIFT  &trans          &trans          &trans           &trans  &kp END  &kp HOME  &trans          &trans          &trans           &kp SEMICOLON     &kp RIGHT_SHIFT
-                                                &trans           &trans  &mo 4    &mo 4     &trans          &trans
+&kp ESCAPE      &trans          &kp UP_ARROW    &trans            &trans        &kp END    &kp HOME  &trans          &kp UP_ARROW    &trans           &kp QUESTION      &kp DELETE
+&kp HOME        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW   &trans        &kp END    &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp END
+&kp LEFT_SHIFT  &trans          &trans          &trans            &trans        &kp END    &kp HOME  &trans          &trans          &trans           &kp SEMICOLON     &kp RIGHT_SHIFT
+                                                &kp LEFT_CONTROL  &kp LEFT_ALT  &kp SPACE  &trans    &trans          &trans
             >;
         };
 
