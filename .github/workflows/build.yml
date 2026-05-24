@@ -4,7 +4,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: zmkfirmware/zmk-dev-arm:3.0
+      image: zmkfirmware/zmk-dev-arm:3.5-branch
     strategy:
       fail-fast: false
       matrix:
