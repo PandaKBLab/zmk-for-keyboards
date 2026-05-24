@@ -49,9 +49,11 @@ jobs:
       - name: West Build (${{ matrix.shield }})
         run: west build -s zmk/app -b ${{ matrix.board }} -- -DSHIELD="${{ matrix.shield }}" -DZMK_CONFIG="${GITHUB_WORKSPACE}/config"
       - name: Rename ZMK
-        run: cp build/zephyr/zmk.uf2 ${{ matrix.shield }}-${{ matrix.board }}-zmk.uf2
+        run: |
+          BOARD_SAFE=$(echo "${{ matrix.board }}" | tr '/' '-')
+          cp build/zephyr/zmk.uf2 ${{ matrix.shield }}-${BOARD_SAFE}-zmk.uf2
       - name: Archive (${{ matrix.shield }})
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.shield }}-${{ matrix.board }}-zmk-${{ strategy.job-index }}
-          path: ${{ matrix.shield }}-${{ matrix.board }}-zmk.uf2
+          path: ${{ matrix.shield }}-*-zmk.uf2
