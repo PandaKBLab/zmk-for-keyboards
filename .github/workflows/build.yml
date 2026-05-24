@@ -9,12 +9,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - board: nice_nano/nrf52840
-            shield: corne_left
-          - board: nice_nano/nrf52840
-            shield: corne_right
-          - board: nice_nano/nrf52840
-            shield: settings_reset
+        - board: nice_nano_v2
+          shield: corne_left
+        - board: nice_nano_v2
+          shield: corne_right
+        - board: nice_nano_v2
+          shield: settings_reset
     steps:
       - name: Checkout
         uses: actions/checkout@v4
