@@ -4,23 +4,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: zmkfirmware/zmk-build-arm:stable
+      image: zmkfirmware/zmk-build-arm:3.5
     strategy:
       fail-fast: false
       matrix:
         include:
-          # Lado Izquierdo
-          - board: nice_nano_v2
+          - board: nice_nano/nrf52840
             shield: corne_left
-            
-          # Lado Derecho
-          - board: nice_nano_v2
+          - board: nice_nano/nrf52840
             shield: corne_right
-            
-          # Reset
-          - board: nice_nano_v2
+          - board: nice_nano/nrf52840
             shield: settings_reset
-            
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -49,9 +43,12 @@ jobs:
       - name: West Build (${{ matrix.shield }})
         run: west build -s zmk/app -b ${{ matrix.board }} -- -DSHIELD="${{ matrix.shield }}" -DZMK_CONFIG="${GITHUB_WORKSPACE}/config"
       - name: Rename ZMK
-        run: cp build/zephyr/zmk.uf2 ${{ matrix.shield }}-${{ matrix.board }}-zmk.uf2
+        run: |
+          BOARD_SAFE=$(echo "${{ matrix.board }}" | tr '/' '-')
+          cp build/zephyr/zmk.uf2 ${{ matrix.shield }}-${BOARD_SAFE}-zmk.uf2
+          echo "BOARD_SAFE=${BOARD_SAFE}" >> $GITHUB_ENV
       - name: Archive (${{ matrix.shield }})
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.shield }}-${{ matrix.board }}-zmk-${{ strategy.job-index }}
-          path: ${{ matrix.shield }}-${{ matrix.board }}-zmk.uf2
+          name: ${{ matrix.shield }}-${{ env.BOARD_SAFE }}-zmk-${{ strategy.job-index }}
+          path: ${{ matrix.shield }}-*-zmk.uf2
