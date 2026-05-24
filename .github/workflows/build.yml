@@ -18,6 +18,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Delete Previous Cache
+        run: |
+          rm -rf modules/ tools/ zephyr/ bootloader/ zmk/
+        continue-on-error: true
       - name: Cache west modules
         uses: actions/cache@v4
         env:
