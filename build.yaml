@@ -6,24 +6,22 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: zmkfirmware/zmk-build-arm:stable
+      image: zmkfirmware/zmk-build-arm:3.5
     name: Build
     strategy:
       fail-fast: false
-      matrix:
+    matrix:
         include:
-          # --- SOLO UNA VEZ CADA LADO ---
-          
           # Lado Izquierdo
-          - board: nice_nano_v2
+          - board: nice_nano/nrf52840
             shield: corne_left
             
           # Lado Derecho
-          - board: nice_nano_v2
+          - board: nice_nano/nrf52840
             shield: corne_right
             
           # Reset
-          - board: nice_nano_v2
+          - board: nice_nano/nrf52840
             shield: settings_reset
     steps:
       - name: Checkout
