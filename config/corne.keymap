@@ -152,10 +152,10 @@
 
         layer_4 {
             bindings = <
-&trans  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2      &trans  &bt BT_NXT      &rgb_ug RGB_ON   &trans  &trans       &trans  &trans  &trans
-&trans  &trans         &bootloader    &ext_power EP_TOG  &trans  &bt BT_CLR_ALL  &trans           &trans  &bootloader  &trans  &trans  &trans
-&trans  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2       &trans  &bt BT_PRV      &rgb_ug RGB_OFF  &trans  &trans       &trans  &trans  &trans
-                                      &trans             &trans  &trans          &trans           &trans  &trans
+&trans  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2      &trans  &bt BT_NXT      &rgb_ug RGB_ON   &rgb_ug RGB_HUI  &trans       &trans  &trans  &trans
+&trans  &trans         &bootloader    &ext_power EP_TOG  &trans  &bt BT_CLR_ALL  &rgb_ug RGB_TOG  &rgb_ug RGB_SAI  &bootloader  &trans  &trans  &trans
+&trans  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2       &trans  &bt BT_PRV      &rgb_ug RGB_OFF  &rgb_ug RGB_BRI  &trans       &trans  &trans  &trans
+                                      &trans             &trans  &trans          &trans           &trans           &trans
             >;
         };
     };
